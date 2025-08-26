@@ -1,0 +1,330 @@
+*{
+  padding: 0;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  color: black;
+}
+.main {
+  height: 900vh;
+  border: 2px solid black;
+}
+.navbar {
+ 
+  height: 13vh;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.navbar-first {
+ 
+  height: 15vh;
+  width: 70%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.input{
+  font-size: 20px;
+    width: 20%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.chanel{
+    font-size: 45px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.second-Navbar{
+   
+    height: 8vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-family: fut;
+}
+.b{
+    color:black;
+}
+.hero-section{
+    align-self: flex-end;
+    text-align: center;;
+    background-position: top;
+    background-size: cover;
+  height: 75vh;
+background-image: url("https://www.chanel.com/puls-img/c_limit,w_2400/q_auto:good,dpr_auto,f_auto/1754918779977-one-hpcorpo-pre-launch-slidinghero-d-2880x1296pxx2_2592x5760.jpg");
+}
+.hero-section2{ 
+    text-align: center; 
+ background-position: top;
+ background-size: cover;
+ height: 75vh;
+ background-image: url("https://www.chanel.com/puls-img/c_limit,w_2400/q_auto:good,dpr_auto,f_auto/1754921535154-one-hpcorpo-launch-slidinghero-d-2880x1296px_1296x2880.jpg");
+}
+.hero-section3{
+    text-align: center;
+    background-position:top;
+    background-size:cover;
+    background-repeat: no-repeat;
+    height: 70vh;
+    background-image: url("https://www.chanel.com/puls-img/c_limit,w_2400/q_auto:good,dpr_auto,f_auto/1732712528486-onehpcorpodslidinghero2880x1260px3jpg_1260x2880.jpg");
+}
+
+
+.hero-section4{
+    text-align: center;
+    margin: 0;
+   background-size: contain;
+    background-position: center;
+    height: 70vh;
+    background-image: url("https://www.chanel.com/puls-img/c_limit,w_2400/q_auto:good,dpr_auto,f_auto/1751275456896-homepagecorpoonedesktop36jpg_2510x5760.jpg");
+}
+.hero-section5{
+    text-align: center;
+     background-size:cover;
+    background-position:top;
+    height: 70vh;
+    background-image: url("https://www.chanel.com/puls-img/c_limit,w_2400/q_auto:good,dpr_auto,f_auto/1755004823289-one-hpcorpo-pre-launch-slidinghero-d-2880x1296px-4_1260x2880.jpg");
+}
+.hero-section6{
+    text-align: center;
+     background-size: cover;
+    background-position:top;
+    height: 70vh;
+    background-image: url("https://www.chanel.com/puls-img/c_limit,w_2400/q_auto:good,dpr_auto,f_auto/1741006855530-hpcorpodesk4k5760x2520jpg_2520x5760.jpg");
+}
+.hero-section7{
+    text-align: center;
+     background-size: cover;
+    background-position: top;
+    height: 70vh;
+    background-image: url("https://www.chanel.com/puls-img/c_limit,w_2400/q_auto:good,dpr_auto,f_auto/1752658768112-hpeyeweardesktop2880x162011jpg_3240x5760.jpg");
+
+}
+.hero-section8{
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    background-image: url("https://www.chanel.com/puls-img/c_limit,w_2400/q_auto:good,dpr_auto,f_auto/1746168757489-hpcorpodesk4k5760x2520v2jpg_2520x5760.jpg");
+
+}
+.hero-section9{
+    text-align: center;
+     background-size:cover;
+    background-position:center;
+    height:75vh;
+    background-image: url("https://www.chanel.com/puls-img/c_limit,w_2400/q_auto:good,dpr_auto,f_auto/1751994564583-homepagecorpoonedesktop39jpg_1620x2880.jpg");
+}
+
+.hero-section10{
+    
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    height: 75vh;
+    background-image: url("https://www.chanel.com/puls-img/c_limit,w_2400/q_auto:good,dpr_auto,f_auto/1741013129693-hpcorpodesk4k5760x25201jpg_2520x5760.jpg");
+}
+.hero-section11{
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    background-image: url("https://www.chanel.com/puls-img/c_limit,w_2400/q_auto:good,dpr_auto,f_auto/1742562117322-homepagecorpoonedesktopjpg_3240x5760.jpg");
+}
+.last1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 50vh;
+    
+  
+}
+.box1,.box2,.box3{
+    font-family: 'Avenir', 'Futura', sans-serif;
+    height: 30vh;
+    width: 20%;
+
+}
+.box1 h3, .box2 h3, .box3 h3 {
+    margin-bottom: 20px; 
+}
+
+.box1 p, .box2 p, .box3 p {
+    margin-bottom: 20px; 
+}    
+    
+
+.last2{
+      height: 15vh;
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  background-color: black;
+}
+.name{
+    color: white;
+     font-size: 45px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.last3{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 70vh;
+    border: 1px solid black;
+    background-color: black;
+
+}
+.box4,.box5,.box6,.box7{
+    font-family: "ITC Avant Garde Gothic", "Proxima Nova", sans-serif;
+    height: 55vh;
+    width: 20%;
+    
+}
+.box8{
+    display: flex;
+    justify-content: center;
+    align-self: flex-end;
+    gap: 10px;
+}
+.a{
+    color: white;
+}
+
+.heading{
+    color:white;
+    font-size: 15px;
+}
+p{
+    color: grey;
+    font-size:12px ;
+}
+.last4{
+    display:flex;
+    justify-content:left;
+    height:15vh;
+    background-color: black;
+    gap: 10px;
+    
+}
+.btn2{
+    padding-bottom: 100px;
+    color: white;
+    border: none;
+    background:none;
+    
+}
+.lst{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding-left: 15px;
+}
+.top{
+    font-weight: bold;
+    font-family:"Couture", sans-serif;
+    font-size: 15px;
+    padding-top: 350px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+.mid{
+    font-weight: 300;
+    font-family:"Avenir", sans-serif ;
+    font-weight: 35px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    color: white;
+  
+}
+.btn{
+    gap: 15px;
+    border: none;
+    color:black;
+    background: white;
+    padding: 12px;
+    
+}
+.top2{
+    font-family:"Couture", sans-serif;
+    padding-top: 270px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+.mid2{
+        font-family:"Avenir", sans-serif ;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+.top3{
+    font-family:"Couture", sans-serif;
+    padding-top: 320px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+.mid3{
+    font-family:"Avenir", sans-serif ;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+.img1{
+    width: 10%;
+    height: 5vh;
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    gap: 10px;
+}
+h4{
+    gap:10px;
+    width:50%;
+}
+.inpt1[type=text]{
+    border:none;
+    border-bottom: 1px solid gray;
+    border-right: 1px solid gray;
+    width: 100%;
+   /* background-image: url("https://img.icons8.com/ios-filled/50/000000/search--v1.png");
+    background-repeat: no-repeat;
+    display: flex;*/
+
+   
+}
+    
+
+
+.inpt1:hover{
+    border-bottom: 1px solid black;
+}
+.inpt2{
+    border:none;
+    border-bottom: 1px solid gray;
+    border-right: 1px solid gray;
+    width: 100%;
+}
+.inpt2:hover{
+    border-bottom: 1px solid black;
+}
+img{
+    height: 35vh;
+    filter: drop-shadow(200px 4px 6px blue);
+}
+
+
+   
+   
+
+
+
+
+
+
+
+
+
+
+    
+    
+    
